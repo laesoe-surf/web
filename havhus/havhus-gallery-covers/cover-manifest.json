@@ -1,0 +1,53 @@
+{
+  "landskabet": [
+    {
+      "path": "havhus/inspiration/covers/landskabet-01.webp",
+      "original": "qvist-cabins-5.jpg",
+      "permission": "verify before public publication"
+    },
+    {
+      "path": "havhus/inspiration/covers/landskabet-02.webp",
+      "original": "Klitmøller2.jpg",
+      "permission": "verify before public publication"
+    },
+    {
+      "path": "havhus/inspiration/covers/landskabet-03.webp",
+      "original": "Ebletoft(1).jpg",
+      "permission": "verify before public publication"
+    }
+  ],
+  "oplevelser": [
+    {
+      "path": "havhus/inspiration/covers/oplevelser-01.webp",
+      "original": "surf05.webp",
+      "permission": "verify before public publication"
+    },
+    {
+      "path": "havhus/inspiration/covers/oplevelser-02.webp",
+      "original": "cbwzxifjkzmah5me7goi.jpg",
+      "permission": "verify before public publication"
+    },
+    {
+      "path": "havhus/inspiration/covers/oplevelser-03.webp",
+      "original": "20211116-124536-2-7630x5666max-fuglsang-soe.jpg.webp",
+      "permission": "verify before public publication"
+    }
+  ],
+  "forbindelser": [
+    {
+      "path": "havhus/inspiration/covers/forbindelser-01.webp",
+      "original": "Stra%CC%88nde%20in%20Da%CC%88nemark-Aufmacher-GettyImages-global-2.jpg.webp",
+      "permission": "verify before public publication"
+    },
+    {
+      "path": "havhus/inspiration/covers/forbindelser-02.webp",
+      "original": "solastranden-01-mobility-aids-on-beach-route.jpg",
+      "permission": "verify before public publication"
+    },
+    {
+      "path": "havhus/inspiration/covers/forbindelser-03.webp",
+      "original": "gudmindrup-01-timber-dune-approach.jpg",
+      "permission": "verify before public publication"
+    }
+  ]
+}

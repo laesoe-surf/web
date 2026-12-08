@@ -1,0 +1,1 @@
+Nine selected cover images in display order. Preserve existing expanded galleries and layout. Use local or access-restricted meeting preview until image rights are confirmed. Source filenames retained in manifest; credits still need verification. Gudmindrup 01 selected for clear timber approach.
